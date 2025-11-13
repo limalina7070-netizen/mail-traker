@@ -1,0 +1,5 @@
+{
+  "name": " Email Open Tracker",
+  "description": "A tool to generate tracking pixels for SMTP emails and monitor their open status. This is a frontend demonstration and uses local storage to simulate tracking events.",
+  "requestFramePermissions": []
+}
